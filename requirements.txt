@@ -1,0 +1,3 @@
+numpy
+# openpyxl is needed only for part 11 of checks.py (optional)
+openpyxl
