@@ -11,6 +11,10 @@
 
 Kielbik A, Hellwich E, Bahlinger V, Sowa P, Lambton D, Kühs M, Barcena ML, Vakhrusheva O, Proebsting H, Walz S, Schäffer TE, Fend F, Novickij V, Amend B, Tsaur I. "Nanosecond pulsed electric fields induce cell-size-dependent selective permeabilization of urothelial cancer cells". *Communications Biology* 9, article 153 (2025; published 30 December 2025). DOI: [10.1038/s42003-025-09432-7](https://doi.org/10.1038/s42003-025-09432-7). Europe PMC: [PMC12868620](https://europepmc.org/article/PMC/PMC12868620).
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Dataset
 
 The values are in `42003_2025_9432_MOESM4_ESM.xlsx` (the paper's "Supplementary Data"), sheet "Figure S8a": a time column (0 to 590 s in steps of 10 s) and three value columns for each of 15 combinations of Ca²⁺ concentration (0, 2, 5 mM) and cell type (patient-derived organoids BCO 154, BCO 270, BCO 319; RT4 and SV-HUC 1 spheroids). `s8a_published.csv` is a transcription of every cell (checked against the workbook).
@@ -205,7 +209,3 @@ cd rngdetect_replay_kit && python replay.py
 ```
 
 **Funding stated** (Funding). "Open Access funding enabled and organized by Projekt DEAL."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
